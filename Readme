@@ -1,16 +1,15 @@
 # Network Intrusion Detection Using Machine Learning
 
-A Machine Learning project focused on optimizing classification algorithms for network intrusion detection using the **UNSW-NB15 dataset**.
+A Machine Learning project for detecting network intrusions using the **UNSW-NB15 dataset**, with a focus on hyperparameter optimization and model performance comparison.
 
 ## Project Overview
 
-The objective is to classify network traffic into two categories:
+The goal is to classify network traffic into two categories:
+
 - **Normal (0):** Legitimate network traffic.
-- **Malicious (1):** Potentially harmful network traffic.
+- **Malicious (1):** Malicious network traffic.
 
-The project compares different Machine Learning algorithms and hyperparameter optimization strategies to identify the most effective model.
-
-## Algorithms
+## Machine Learning Algorithms
 
 - Decision Tree
 - Random Forest
@@ -18,31 +17,17 @@ The project compares different Machine Learning algorithms and hyperparameter op
 
 ## Hyperparameter Optimization
 
-Two optimization methods are evaluated:
-
 - Grid Search
 - Randomized Search
 
-## Methodology
+## Data Processing
 
-The project follows the seven stages of the Data Mining process:
-
-1. Business Understanding
-2. Data Selection and Collection
-3. Data Preprocessing and Cleaning
-4. Data Transformation
-5. Data Mining and Model Optimization
-6. Evaluation and Interpretation
-7. Knowledge Presentation
-
-## Data Preprocessing
-
-- Data quality analysis
+- Data cleaning and quality analysis
 - Exploratory Data Analysis (EDA)
-- Categorical feature encoding
+- Categorical encoding
 - Logarithmic transformation
 - Feature normalization
-- Prevention of data leakage
+- Data leakage prevention
 
 ## Evaluation Metrics
 
@@ -52,11 +37,11 @@ The project follows the seven stages of the Data Mining process:
 - F1-score
 - Confusion Matrix
 
-The F1-score is used as the primary evaluation metric, with particular attention to Recall to reduce undetected attacks.
+**F1-score** is the primary evaluation metric, with particular attention to Recall to minimize undetected attacks.
 
 ## Dataset
 
-**UNSW-NB15** — A public network intrusion detection dataset containing normal and malicious network traffic.
+**UNSW-NB15** — Public dataset containing normal and malicious network traffic.
 
 Official training and testing partitions are used.
 
@@ -83,4 +68,4 @@ Official training and testing partitions are used.
 
 ---
 
-*Academic project — Data Mining module.*
+*Academic Project — Data Mining Module.*
