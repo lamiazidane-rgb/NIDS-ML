@@ -1,0 +1,65 @@
+[
+  {
+    "algorithme": "Decision Tree",
+    "methode": "Par défaut",
+    "hyperparametres": {},
+    "accuracy": 0.9469890099862553,
+    "precision": 0.9621918428737667,
+    "recall": 0.9598293957978673,
+    "f1": 0.9610091484958909,
+    "temps_entrainement_s": 9.827029900043271,
+    "temps_optimisation_s": 0.0,
+    "confusion_cv": [
+      [
+        51499,
+        4501
+      ],
+      [
+        4794,
+        114547
+      ]
+    ]
+  },
+  {
+    "algorithme": "Random Forest",
+    "methode": "Par défaut",
+    "hyperparametres": {},
+    "accuracy": 0.9580360554576511,
+    "precision": 0.9612719848743949,
+    "recall": 0.9777360687774616,
+    "f1": 0.9694341032757715,
+    "temps_entrainement_s": 47.650749999971595,
+    "temps_optimisation_s": 0.0,
+    "confusion_cv": [
+      [
+        51299,
+        4701
+      ],
+      [
+        2657,
+        116684
+      ]
+    ]
+  },
+  {
+    "algorithme": "Logistic Regression",
+    "methode": "Par défaut",
+    "hyperparametres": {},
+    "accuracy": 0.9398315282791817,
+    "precision": 0.9384945718194282,
+    "recall": 0.9755323050817353,
+    "f1": 0.9566544296180425,
+    "temps_entrainement_s": 22.303087199979927,
+    "temps_optimisation_s": 0.0,
+    "confusion_cv": [
+      [
+        48370,
+        7630
+      ],
+      [
+        2920,
+        116421
+      ]
+    ]
+  }
+]

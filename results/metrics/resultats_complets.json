@@ -1,0 +1,171 @@
+[
+  {
+    "algorithme": "Decision Tree",
+    "methode": "Par défaut",
+    "hyperparametres": {},
+    "accuracy": 0.9469890099862553,
+    "precision": 0.9621918428737667,
+    "recall": 0.9598293957978673,
+    "f1": 0.9610091484958909,
+    "temps_entrainement_s": 9.827029900043271,
+    "temps_optimisation_s": 0.0,
+    "confusion_cv": [
+      [
+        51499,
+        4501
+      ],
+      [
+        4794,
+        114547
+      ]
+    ]
+  },
+  {
+    "algorithme": "Random Forest",
+    "methode": "Par défaut",
+    "hyperparametres": {},
+    "accuracy": 0.9580360554576511,
+    "precision": 0.9612719848743949,
+    "recall": 0.9777360687774616,
+    "f1": 0.9694341032757715,
+    "temps_entrainement_s": 47.650749999971595,
+    "temps_optimisation_s": 0.0,
+    "confusion_cv": [
+      [
+        51299,
+        4701
+      ],
+      [
+        2657,
+        116684
+      ]
+    ]
+  },
+  {
+    "algorithme": "Logistic Regression",
+    "methode": "Par défaut",
+    "hyperparametres": {},
+    "accuracy": 0.9398315282791817,
+    "precision": 0.9384945718194282,
+    "recall": 0.9755323050817353,
+    "f1": 0.9566544296180425,
+    "temps_entrainement_s": 22.303087199979927,
+    "temps_optimisation_s": 0.0,
+    "confusion_cv": [
+      [
+        48370,
+        7630
+      ],
+      [
+        2920,
+        116421
+      ]
+    ]
+  },
+  {
+    "algorithme": "Decision Tree",
+    "methode": "Grid Search",
+    "hyperparametres": {
+      "criterion": "entropy",
+      "max_depth": 20,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2
+    },
+    "accuracy": 0.9486201173712937,
+    "precision": 0.9612334005305643,
+    "recall": 0.9633655030944159,
+    "f1": 0.9622964644839404,
+    "f1_ecart_type": 0.0005828972935040622,
+    "temps_entrainement_s": 8.79633116722107,
+    "temps_optimisation_s": 236.99406160000945,
+    "nb_configurations": 36
+  },
+  {
+    "algorithme": "Decision Tree",
+    "methode": "Randomized Search",
+    "hyperparametres": {
+      "criterion": "gini",
+      "max_depth": 20,
+      "min_samples_leaf": 14,
+      "min_samples_split": 10
+    },
+    "accuracy": 0.9487741030335176,
+    "precision": 0.958137336908079,
+    "recall": 0.966985357198687,
+    "f1": 0.9625407443929791,
+    "f1_ecart_type": 0.0010199841329909126,
+    "temps_entrainement_s": 8.151941776275635,
+    "temps_optimisation_s": 110.30948130000615,
+    "nb_configurations": 20
+  },
+  {
+    "algorithme": "Random Forest",
+    "methode": "Grid Search",
+    "hyperparametres": {
+      "max_depth": null,
+      "max_features": 0.2,
+      "min_samples_split": 2,
+      "n_estimators": 200
+    },
+    "accuracy": 0.959307862964167,
+    "precision": 0.9623771827796528,
+    "recall": 0.9784650673767855,
+    "f1": 0.9703542970646669,
+    "f1_ecart_type": 0.00041116383315185586,
+    "temps_entrainement_s": 180.2299017906189,
+    "temps_optimisation_s": 2303.1193171999766,
+    "nb_configurations": 16
+  },
+  {
+    "algorithme": "Random Forest",
+    "methode": "Randomized Search",
+    "hyperparametres": {
+      "max_depth": null,
+      "max_features": 0.2,
+      "min_samples_split": 2,
+      "n_estimators": 137
+    },
+    "accuracy": 0.959302159791492,
+    "precision": 0.9623082469652245,
+    "recall": 0.9785321042124098,
+    "f1": 0.9703522832758221,
+    "f1_ecart_type": 0.0004012324467388399,
+    "temps_entrainement_s": 173.62488102912903,
+    "temps_optimisation_s": 1347.2821407999727,
+    "nb_configurations": 8
+  },
+  {
+    "algorithme": "Logistic Regression",
+    "methode": "Grid Search",
+    "hyperparametres": {
+      "C": 10,
+      "l1_ratio": 1.0,
+      "solver": "liblinear"
+    },
+    "accuracy": 0.9406413787990259,
+    "precision": 0.9395622148124909,
+    "recall": 0.9755406826061307,
+    "f1": 0.957213096416834,
+    "f1_ecart_type": 0.00014115250142658511,
+    "temps_entrainement_s": 1764.941472530365,
+    "temps_optimisation_s": 3543.0743207000196,
+    "nb_configurations": 9
+  },
+  {
+    "algorithme": "Logistic Regression",
+    "methode": "Randomized Search",
+    "hyperparametres": {
+      "C": 15.352246941973492,
+      "l1_ratio": 1.0,
+      "solver": "liblinear"
+    },
+    "accuracy": 0.9407668485978751,
+    "precision": 0.9396012320020332,
+    "recall": 0.9756915100623375,
+    "f1": 0.9573059106382485,
+    "f1_ecart_type": 0.00029891612018368444,
+    "temps_entrainement_s": 501.18702721595764,
+    "temps_optimisation_s": 3254.9177133999765,
+    "nb_configurations": 8
+  }
+]

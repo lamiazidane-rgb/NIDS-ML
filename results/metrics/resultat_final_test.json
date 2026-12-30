@@ -1,0 +1,37 @@
+{
+  "modele": {
+    "algorithme": "Random Forest",
+    "methode": "Grid Search",
+    "hyperparametres": {
+      "max_depth": null,
+      "max_features": 0.2,
+      "min_samples_split": 2,
+      "n_estimators": 200
+    },
+    "accuracy": 0.959307862964167,
+    "precision": 0.9623771827796528,
+    "recall": 0.9784650673767855,
+    "f1": 0.9703542970646669,
+    "f1_ecart_type": 0.00041116383315185586,
+    "temps_entrainement_s": 180.2299017906189,
+    "temps_optimisation_s": 2303.1193171999766,
+    "nb_configurations": 16
+  },
+  "test": {
+    "accuracy": 0.8718481270951757,
+    "precision": 0.8184898265663059,
+    "recall": 0.9858819377040501,
+    "f1": 0.8944213738930304
+  },
+  "confusion": [
+    [
+      27089,
+      9911
+    ],
+    [
+      640,
+      44692
+    ]
+  ],
+  "temps_entrainement_s": 197.0052122999914
+}

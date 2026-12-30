@@ -1,0 +1,10 @@
+algorithme,methode,hyperparametres,accuracy,precision,recall,f1,temps_entrainement_s,temps_optimisation_s
+Decision Tree,Par défaut,défaut,0.94699,0.96219,0.95983,0.96101,9.82703,0.0
+Random Forest,Par défaut,défaut,0.95804,0.96127,0.97774,0.96943,47.65075,0.0
+Logistic Regression,Par défaut,défaut,0.93983,0.93849,0.97553,0.95665,22.30309,0.0
+Decision Tree,Grid Search,"criterion=entropy, max_depth=20, min_samples_leaf=1, min_samples_split=2",0.94862,0.96123,0.96337,0.9623,8.79633,236.99406
+Decision Tree,Randomized Search,"criterion=gini, max_depth=20, min_samples_leaf=14, min_samples_split=10",0.94877,0.95814,0.96699,0.96254,8.15194,110.30948
+Random Forest,Grid Search,"max_depth=None, max_features=0.2, min_samples_split=2, n_estimators=200",0.95931,0.96238,0.97847,0.97035,180.2299,2303.11932
+Random Forest,Randomized Search,"max_depth=None, max_features=0.2, min_samples_split=2, n_estimators=137",0.9593,0.96231,0.97853,0.97035,173.62488,1347.28214
+Logistic Regression,Grid Search,"C=10, l1_ratio=1.0, solver=liblinear",0.94064,0.93956,0.97554,0.95721,1764.94147,3543.07432
+Logistic Regression,Randomized Search,"C=15.352246941973492, l1_ratio=1.0, solver=liblinear",0.94077,0.9396,0.97569,0.95731,501.18703,3254.91771
